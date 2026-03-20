@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy 8 Month Anniversary ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    :root {
+      --pink: #ff7eb6;
+      --soft-pink: #ffc1da;
+      --deep-pink: #ff4f95;
+      --glass: rgba(255, 255, 255, 0.16);
+      --glass-dark: rgba(0, 0, 0, 0.35);
+      --white: #ffffff;
+    }
+
+    body {
+      min-height: 100vh;
+      font-family: 'Poppins', sans-serif;
+      color: var(--white);
+      overflow-x: hidden;
+      background: linear-gradient(rgba(23, 8, 16, 0.45), rgba(22, 6, 16, 0.55)), url('background.jpg') center/cover no-repeat fixed;
+      position: relative;
+    }
+
+    .hearts {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      overflow: hidden;
+      z-index: 1;
+    }
+
+    .heart {
+      position: absolute;
+      bottom: -40px;
+      font-size: 22px;
+      opacity: 0.75;
+      animation: floatUp linear infinite;
+    }
+
+    .heart:nth-child(1) { left: 6%; animation-duration: 11s; }
+    .heart:nth-child(2) { left: 16%; animation-duration: 8s; animation-delay: 1s; }
+    .heart:nth-child(3) { left: 28%; animation-duration: 10s; animation-delay: 2s; }
+    .heart:nth-child(4) { left: 40%; animation-duration: 9s; animation-delay: 1.5s; }
+    .heart:nth-child(5) { left: 55%; animation-duration: 12s; animation-delay: 0.5s; }
+    .heart:nth-child(6) { left: 67%; animation-duration: 8.5s; animation-delay: 2.5s; }
+    .heart:nth-child(7) { left: 79%; animation-duration: 10.5s; animation-delay: 1s; }
+    .heart:nth-child(8) { left: 90%; animation-duration: 9.5s; animation-delay: 3s; }
+
+    @keyframes floatUp {
+      0% {
+        transform: translateY(0) scale(1);
+        opacity: 0;
+      }
+      15% {
+        opacity: 0.75;
+      }
+      100% {
+        transform: translateY(-110vh) scale(1.25);
+        opacity: 0;
+      }
+    }
+
+    .page-wrap {
+      position: relative;
+      z-index: 2;
+    }
+
+    .navbar {
+      width: 100%;
+      padding: 18px 28px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: rgba(255, 255, 255, 0.09);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid rgba(255,255,255,0.15);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .logo {
+      font-family: 'Great Vibes', cursive;
+      font-size: 2rem;
+      color: #fff5fb;
+      text-shadow: 0 4px 18px rgba(0,0,0,0.25);
+    }
+
+    .menu {
+      display: flex;
+      gap: 18px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .dropdown {
+      position: relative;
+      display: inline-block;
+    }
+
+    .dropbtn {
+      background: linear-gradient(135deg, rgba(255,126,182,0.85), rgba(255,79,149,0.9));
+      color: white;
+      padding: 12px 20px;
+      border: 1px solid rgba(255,255,255,0.25);
+      border-radius: 999px;
+      cursor: pointer;
+      font-size: 0.95rem;
+      font-weight: 600;
+      box-shadow: 0 10px 25px rgba(255,79,149,0.25);
+      transition: 0.3s ease;
+    }
+
+    .dropbtn:hover {
+      transform: translateY(-2px) scale(1.02);
+      box-shadow: 0 14px 30px rgba(255,79,149,0.35);
+    }
+
+    .dropdown-content {
+      display: none;
+      position: absolute;
+      right: 0;
+      top: 56px;
+      background: rgba(26, 14, 21, 0.96);
+      min-width: 240px;
+      border-radius: 18px;
+      overflow: hidden;
+      box-shadow: 0 18px 35px rgba(0,0,0,0.35);
+      border: 1px solid rgba(255,255,255,0.08);
+    }
+
+    .dropdown-content a {
+      color: white;
+      padding: 13px 16px;
+      text-decoration: none;
+      display: block;
+      border-bottom: 1px solid rgba(255,255,255,0.06);
+      font-size: 0.95rem;
+    }
+
+    .dropdown-content a:hover {
+      background: rgba(255,255,255,0.08);
+    }
+
+    /* Removed hover behavior to prevent disappearing */
+
+    .hero {
+      min-height: calc(100vh - 90px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 40px 20px 70px;
+    }
+
+    .hero-card {
+      max-width: 900px;
+      background: rgba(255, 255, 255, 0.13);
+      backdrop-filter: blur(16px);
+      border: 1px solid rgba(255,255,255,0.18);
+      border-radius: 34px;
+      padding: 44px 30px;
+      box-shadow: 0 24px 50px rgba(0,0,0,0.3);
+    }
+
+    .hero h1 {
+      font-family: 'Great Vibes', cursive;
+      font-size: clamp(3rem, 7vw, 5.3rem);
+      margin-bottom: 16px;
+      line-height: 1.08;
+      text-shadow: 0 8px 24px rgba(0,0,0,0.22);
+    }
+
+    .hero p {
+      font-size: 1.08rem;
+      line-height: 1.85;
+      margin-bottom: 18px;
+    }
+
+    .subtitle {
+      font-size: 1rem;
+      opacity: 0.95;
+      margin-top: 10px;
+    }
+
+    .btn-row {
+      display: flex;
+      gap: 14px;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin-top: 28px;
+    }
+
+    .btn {
+      padding: 13px 22px;
+      border: none;
+      border-radius: 999px;
+      cursor: pointer;
+      font-size: 1rem;
+      font-weight: 600;
+      color: #381321;
+      background: linear-gradient(135deg, #fff7fb, #ffd8e8);
+      transition: transform 0.2s ease, opacity 0.2s ease, box-shadow 0.2s ease;
+      box-shadow: 0 14px 28px rgba(0,0,0,0.18);
+    }
+
+    .btn:hover {
+      transform: translateY(-3px);
+      opacity: 0.96;
+      box-shadow: 0 18px 34px rgba(0,0,0,0.22);
+    }
+
+    .music-tag {
+      margin-top: 24px;
+      display: inline-block;
+      background: rgba(255,255,255,0.14);
+      border: 1px solid rgba(255,255,255,0.18);
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-size: 0.92rem;
+    }
+
+    .modal {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.76);
+      z-index: 2000;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .modal-content {
+      background: rgba(25, 14, 22, 0.96);
+      width: min(820px, 95vw);
+      border-radius: 26px;
+      padding: 24px;
+      position: relative;
+      text-align: center;
+      box-shadow: 0 22px 48px rgba(0,0,0,0.45);
+      border: 1px solid rgba(255,255,255,0.08);
+    }
+
+    .modal img {
+      width: 100%;
+      max-height: 70vh;
+      object-fit: cover;
+      border-radius: 18px;
+      margin-top: 14px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+    }
+
+    .note-box {
+      text-align: left;
+      line-height: 1.95;
+      font-size: 1.06rem;
+      padding: 14px 8px;
+      white-space: pre-line;
+    }
+
+    .close {
+      position: absolute;
+      top: 12px;
+      right: 18px;
+      font-size: 1.9rem;
+      cursor: pointer;
+      color: white;
+    }
+
+    .footer-note {
+      margin-top: 20px;
+      font-size: 0.95rem;
+      opacity: 0.9;
+    }
+
+    .small-note {
+      margin-top: 10px;
+      font-size: 0.88rem;
+      opacity: 0.8;
+    }
+
+    @media (max-width: 700px) {
+      .navbar {
+        flex-direction: column;
+        gap: 14px;
+      }
+
+      .dropdown-content {
+        right: auto;
+        left: 0;
+      }
+
+      .hero-card {
+        padding: 30px 18px;
+      }
+
+      .hero h1 {
+        font-size: 3rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <audio id="mainSong" loop>
+    <source src="main-song.mp3" type="audio/mpeg" />
+  </audio>
+
+  <audio id="gallerySong" loop>
+    <source src="gallery-song.mp3" type="audio/mpeg" />
+  </audio>
+
+  <audio id="noteSong" loop>
+    <source src="note-song.mp3" type="audio/mpeg" />
+  </audio>
+
+  <div class="hearts">
+    <span class="heart">💖</span>
+    <span class="heart">💕</span>
+    <span class="heart">💗</span>
+    <span class="heart">💞</span>
+    <span class="heart">💘</span>
+    <span class="heart">💓</span>
+    <span class="heart">💝</span>
+    <span class="heart">❤️</span>
+  </div>
+
+  <div class="page-wrap">
+    <nav class="navbar">
+      <div class="logo">Ashwin ❤️ Dornique — 8 Months Together</div>
+      <div class="menu">
+        <div class="dropdown" onclick="toggleDropdown(event)">
+          <button class="dropbtn">Memories & Note ▼</button>
+          <div class="dropdown-content">
+            <a href="#" onclick="openGallery(0)">Pictures 📸</a>
+            <a href="#" onclick="openNote()">Open Note 💌</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <section class="hero">
+      <div class="hero-card">
+        <h1>Happy 8 Month Anniversary 💖
+Ashwin & Dornique</h1>
+        <p>
+          I made this little romantic website just for you. Every picture here holds a memory,
+          every word holds love, and every part of this page was made with you in my heart.
+        </p>
+        <div class="subtitle">20 July 2025 → 20 March 2026 💕
+Eight months down, and I still choose you with all of me.</div>
+
+        <div class="btn-row">
+          <button class="btn" onclick="openNote()">Read My Note</button>
+          <button class="btn" onclick="openImage('pic1.jpg', 'The day my heart chose you 💖')">Open First Picture</button>
+          <button class="btn" onclick="playMainSong()">Play Main Song</button>
+        </div>
+
+        <div class="music-tag">🎶 Main page uses one song, pictures use another, and the note has its own special song.</div>
+        <div class="small-note">Replace the mp3 files with your chosen songs and keep the names exactly the same.</div>
+      </div>
+    </section>
+  </div>
+
+  <div id="imageModal" class="modal" onclick="closeModal('imageModal')">
+    <div class="modal-content" onclick="event.stopPropagation()">
+      <span class="close" onclick="closeModal('imageModal')">&times;</span>
+      <h2 id="imageTitle">Memory</h2>
+      <img id="modalImage" src="" alt="Memory photo" />
+      <div class="btn-row">
+        <button class="btn" onclick="prevImage()">← Previous</button>
+        <button class="btn" onclick="nextImage()">Next →</button>
+      </div>
+      <div class="footer-note">This gallery plays your picture song 🎵</div>
+    </div>
+  </div>
+  </div>
+
+  <div id="noteModal" class="modal" onclick="closeModal('noteModal')">
+    <div class="modal-content" onclick="event.stopPropagation()">
+      <span class="close" onclick="closeModal('noteModal')">&times;</span>
+      <h2>My Note To You 💌</h2>
+      <div class="note-box">
+        you are more than loved, you are more than enough. i am really proud of you and all of your achievements. i wont lie asking you out the 20th July 2025 was a big shock for myself, nogal op die eerste date vra ek vir jou om my meisie te wees maar im definitely looking back and glad i did. you are one amazing and beautiful girl. i hope you achieve everything you want and i hope your heart heals from everything that hurt you, and may your scars tell the world a massive testimony. i love you you Piggles
+      </div>
+      <div class="footer-note">A different song plays here, just for your note 💕</div>
+    </div>
+  </div>
+
+  <script>
+    const mainSong = document.getElementById('mainSong');
+    const gallerySong = document.getElementById('gallerySong');
+    const noteSong = document.getElementById('noteSong');
+
+    const galleryImages = [
+      { src: 'pic1.jpg', title: 'The day my heart chose you 💖' },
+      { src: 'pic2.jpg', title: 'Smiles that feel like home 😊' },
+      { src: 'pic3.jpg', title: 'Every moment with you is magic ✨' },
+      { src: 'pic4.jpg', title: 'Us against the world 🌍❤️' },
+      { src: 'pic5.jpg', title: 'Love looks so good on us 😍' },
+      { src: 'pic6.jpg', title: 'My safe place is you 🤍' },
+      { src: 'pic7.jpg', title: 'You make everything better 🌸' },
+      { src: 'pic8.jpg', title: 'Forever starts with you 💍' }
+    ];
+
+    let currentImageIndex = 0;
+
+    function stopAllSongs() {
+      [mainSong, gallerySong, noteSong].forEach(song => {
+        song.pause();
+        song.currentTime = 0;
+      });
+    }
+
+    function safePlay(song) {
+      song.play().catch(() => {
+        console.log('Playback was blocked until user interaction.');
+      });
+    }
+
+    function playMainSong() {
+      stopAllSongs();
+      safePlay(mainSong);
+    }
+
+    function showImage(index) {
+      currentImageIndex = index;
+      document.getElementById('modalImage').src = galleryImages[currentImageIndex].src;
+      document.getElementById('imageTitle').innerText = galleryImages[currentImageIndex].title;
+      document.getElementById('imageModal').style.display = 'flex';
+    }
+
+    function openGallery(index) {
+      stopAllSongs();
+      safePlay(gallerySong);
+      showImage(index);
+    }
+
+    function openImage(src, title) {
+      const foundIndex = galleryImages.findIndex(image => image.src === src);
+      if (foundIndex !== -1) {
+        openGallery(foundIndex);
+      } else {
+        document.getElementById('modalImage').src = src;
+        document.getElementById('imageTitle').innerText = title;
+        document.getElementById('imageModal').style.display = 'flex';
+        stopAllSongs();
+        safePlay(gallerySong);
+      }
+    }
+
+    function nextImage() {
+      currentImageIndex = (currentImageIndex + 1) % galleryImages.length;
+      showImage(currentImageIndex);
+    }
+
+    function prevImage() {
+      currentImageIndex = (currentImageIndex - 1 + galleryImages.length) % galleryImages.length;
+      showImage(currentImageIndex);
+    }
+
+    function openNote() {
+      document.getElementById('noteModal').style.display = 'flex';
+      stopAllSongs();
+      safePlay(noteSong);
+    }
+
+    function closeModal(id) {
+      document.getElementById(id).style.display = 'none';
+      if (id === 'imageModal' || id === 'noteModal') {
+        playMainSong();
+      }
+    }
+
+    window.addEventListener('load', () => {
+      safePlay(mainSong);
+    });
+
+    window.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') {
+        closeModal('imageModal');
+        closeModal('noteModal');
+      }
+
+      if (document.getElementById('imageModal').style.display === 'flex') {
+        if (e.key === 'ArrowRight') {
+          nextImage();
+        }
+        if (e.key === 'ArrowLeft') {
+          prevImage();
+        }
+      }
+    });
+  </script>
+  <script>
+    function toggleDropdown(e) {
+      e.stopPropagation();
+      const menu = document.querySelector('.dropdown-content');
+      menu.style.display = menu.style.display === 'block' ? 'none' : 'block';
+    }
+
+    // close dropdown when clicking outside
+    document.addEventListener('click', function() {
+      const menu = document.querySelector('.dropdown-content');
+      if (menu) menu.style.display = 'none';
+    });
+  </script>
+</body>
+</html>
